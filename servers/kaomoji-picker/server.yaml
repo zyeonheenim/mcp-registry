@@ -1,0 +1,17 @@
+name: kaomoji-picker
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - communication
+    - remote
+about:
+  title: Kaomoji Picker
+  description: Pick kaomoji by mood from 23,670 emoticons across 44 categories, zero dependencies, no API key needed
+  icon: https://avatars.githubusercontent.com/u/207073195
+remote:
+  transport_type: streamable-http
+  url: https://kaomoji.zyeonheenim.stream/mcp
